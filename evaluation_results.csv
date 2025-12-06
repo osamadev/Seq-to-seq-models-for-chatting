@@ -1,0 +1,14 @@
+Category,Metric,Score,Interpretation
+Fluency,Perplexity,620.78,Lower is better
+Overlap,BLEU-1,0.0813,Higher is better (0-1)
+Overlap,BLEU-2,0.0427,Higher is better (0-1)
+Overlap,BLEU-3,0.0297,Higher is better (0-1)
+Overlap,BLEU-4,0.0208,Higher is better (0-1)
+Recall,ROUGE-L Precision,0.1673,Higher is better (0-1)
+Recall,ROUGE-L Recall,0.1002,Higher is better (0-1)
+Recall,ROUGE-L F1,0.1091,Higher is better (0-1)
+Diversity,Distinct-1,0.1226,Higher = more diverse
+Diversity,Distinct-2,0.3510,Higher = more diverse
+Length,Avg Reference Length,10.12,Baseline (tokens)
+Length,Avg Generated Length,5.99,Model output (tokens)
+Length,Length Ratio,0.59,1.0 = same length

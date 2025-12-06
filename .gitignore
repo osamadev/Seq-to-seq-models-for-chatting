@@ -1,0 +1,5 @@
+.venv/
+dataset/
+chatbot_vocab.pkl
+final_chatbot_model.pt
+best_chatbot_model.pt
